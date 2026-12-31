@@ -1,0 +1,3 @@
+[submodule "cube3d"]
+	path = cube3d
+	url = ../kdenlive-cube3d.git
